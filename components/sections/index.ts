@@ -1,0 +1,11 @@
+export { SiteHeader } from "./site-header";
+export { Hero } from "./hero";
+export { TrustIndicators } from "./trust-indicators";
+export { Services } from "./services";
+export { Philosophy } from "./philosophy";
+export { Transformations } from "./transformations";
+export { Specialists } from "./specialists";
+export { Testimonials } from "./testimonials";
+export { AppointmentCTA } from "./appointment-cta";
+export { FAQ } from "./faq";
+export { SiteFooter } from "./site-footer";
