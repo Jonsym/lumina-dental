@@ -37,10 +37,8 @@ const transformations: Transformation[] = [
       "Carillas ultrafinas de porcelana sin tallar el esmalte. Resultado armónico estudiado en simulación digital previa.",
     duration: "3 semanas",
     sessions: "4 sesiones",
-    beforeImage:
-      "https://picsum.photos/seed/lumina-carillas-antes/1200/1500",
-    afterImage:
-      "https://picsum.photos/seed/lumina-carillas-despues/1200/1500",
+    beforeImage: "/transformations/carillas-antes.png",
+    afterImage: "/transformations/carillas-despues.png",
     beforeAlt: "Sonrisa antes del tratamiento de carillas",
     afterAlt: "Sonrisa después del tratamiento de carillas",
   },
